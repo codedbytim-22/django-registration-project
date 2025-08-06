@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Django
+db.sqlite3
+*.log
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+*.env
+
+# Migrations
+**/migrations/
+
+# OS files
+.DS_Store
+Thumbs.db
